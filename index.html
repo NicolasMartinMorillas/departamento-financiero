@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finanzas & Contabilidad · Momentum</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="logo_fin.png" type="image/png"/>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="brand">
+        <img src="logo_fin.png" alt="Momentum" class="logo" />
+        <span class="brand-name">Finanzas & Contabilidad</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#calendario">Calendario</a></li>
+        <li><a href="#reporting">Reporting</a></li>
+        <li><a href="#herramientas">Herramientas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Portal del Departamento Financiero</h1>
+      <p>Calendario operativo, reporting clave y acceso a herramientas en un solo lugar.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#reporting">Ver KPIs</a>
+        <button class="btn btn-outline" onclick="scrollToSection('herramientas')">Ir a Herramientas</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendario" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Calendario</h2>
+      <p class="muted">Fechas de cierre, impuestos y entregables.</p>
+      <div class="calendar">
+        <!-- Placeholder: puedes incrustar Google Calendar o Outlook aquí -->
+        <!-- Ejemplo: <iframe src='URL_DE_TU_CALENDARIO' style='border:0' width='100%' height='600' frameborder='0' scrolling='no'></iframe> -->
+        <div class="calendar-grid" id="calendar-grid">
+          <!-- Generado por JS como ejemplo del mes actual -->
+        </div>
+        <div class="legend">
+          <span class="badge badge-close">Cierre</span>
+          <span class="badge badge-tax">Impuestos</span>
+          <span class="badge badge-report">Reportes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reporting" class="section">
+    <div class="container">
+      <h2 class="section-title">Reporting</h2>
+      <div class="kpis">
+        <div class="kpi-card">
+          <div class="kpi-label">Ingresos (M€)</div>
+          <div class="kpi-value" id="kpi-revenue">--</div>
+          <div class="kpi-trend" id="kpi-revenue-trend">--</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">EBITDA (M€)</div>
+          <div class="kpi-value" id="kpi-ebitda">--</div>
+          <div class="kpi-trend" id="kpi-ebitda-trend">--</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Cash Disponible (M€)</div>
+          <div class="kpi-value" id="kpi-cash">--</div>
+          <div class="kpi-trend" id="kpi-cash-trend">--</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="report-table" id="report-table" aria-describedby="tabla de KPIs">
+          <thead>
+            <tr>
+              <th>Mes</th>
+              <th>Ingresos</th>
+              <th>EBITDA</th>
+              <th>Cash</th>
+              <th>Notas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Filas de ejemplo generadas por JS -->
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">*Datos de ejemplo. Conectar a Excel/CSV/API es trivial (se puede leer con fetch).</p>
+    </div>
+  </section>
+
+  <section id="herramientas" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Herramientas</h2>
+      <div class="tools-grid">
+        <a class="tool" href="#" title="Plantilla cierre mensual">
+          <span class="tool-title">Cierre Mensual</span>
+          <span class="tool-desc">Checklist & plantilla Excel</span>
+        </a>
+        <a class="tool" href="#" title="Modelo P&L abreviado">
+          <span class="tool-title">Modelo P&L</span>
+          <span class="tool-desc">Formato PGC (abreviado)</span>
+        </a>
+        <a class="tool" href="#" title="Control de caja">
+          <span class="tool-title">Control de Caja</span>
+          <span class="tool-desc">Entradas/Salidas & proyección</span>
+        </a>
+        <a class="tool" href="#" title="SPV">
+          <span class="tool-title">SPV Tracker</span>
+          <span class="tool-desc">Estructuras & obligaciones</span>
+        </a>
+        <a class="tool" href="#" title="RICAC mem">
+          <span class="tool-title">Memoria</span>
+          <span class="tool-desc">Guía RICAC 18/10/2013</span>
+        </a>
+        <a class="tool" href="#" title="Calendario fiscal">
+          <span class="tool-title">Calendario Fiscal</span>
+          <span class="tool-desc">Modelos AEAT & plazos</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Momentum · Finanzas & Contabilidad</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

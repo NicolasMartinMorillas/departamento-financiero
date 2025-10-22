@@ -1,0 +1,80 @@
+:root{
+  --color-primary: #1F2A37;   /* azul marino (navy) */
+  --color-accent:  #C7362E;   /* rojo acento */
+  --color-bg:      #F7FAFC;
+  --color-text:    #1F2937;
+  --color-muted:   #6B7280;
+  --radius: 14px;
+  --shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+*{ box-sizing:border-box; }
+body{ margin:0; font-family: "Segoe UI", system-ui, Arial, sans-serif; background:var(--color-bg); color:var(--color-text); line-height:1.6; }
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+
+.container{ max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+header{ position:sticky; top:0; background:white; box-shadow:0 1px 0 rgba(0,0,0,.08); z-index:10; }
+nav{ display:flex; align-items:center; justify-content:space-between; min-height:64px; }
+.brand{ display:flex; align-items:center; gap:10px; }
+.logo{ height:32px; width:auto; }
+.brand-name{ font-weight:700; letter-spacing:.2px; color: var(--color-primary); }
+.nav-links{ list-style:none; display:flex; gap:22px; }
+.nav-links a{ font-weight:600; color:#374151; }
+.nav-links a:hover{ color: var(--color-primary); }
+
+.hero{
+  background: radial-gradient(1100px 380px at 20% -10%, rgba(199,54,46,.35) 0%, transparent 60%),
+              linear-gradient(135deg, var(--color-primary), #0f2133);
+  color:white; padding:80px 0;
+}
+.hero-inner{ text-align:center; }
+.hero h1{ font-size: clamp(28px, 4vw, 44px); margin:0 0 8px; }
+.hero p{ margin:0 0 22px; color:#e9eef6; }
+.cta{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+
+.btn{ padding:10px 18px; border-radius:999px; border:1px solid transparent; cursor:pointer; font-weight:600; }
+.btn-primary{ background: var(--color-accent); color:white; }
+.btn-primary:hover{ filter:brightness(.95); }
+.btn-outline{ background:transparent; border-color:#d9dee6; color:white; }
+.btn-outline:hover{ background:rgba(255,255,255,.1); }
+
+.section{ padding:64px 0; }
+.section-alt{ background:#eef4ff; }
+.section-title{ text-align:center; font-size: clamp(22px, 3vw, 32px); margin:0 0 26px; }
+.muted{ color:var(--color-muted); text-align:center; margin-top:-10px; }
+
+/* Calendario */
+.calendar{ background:white; border-radius: var(--radius); box-shadow: var(--shadow); padding:16px; }
+.calendar-grid{ display:grid; grid-template-columns: repeat(7, 1fr); gap:8px; margin-top:12px; }
+.day{ background:#f8fafc; border:1px solid #e5e7eb; border-radius:10px; min-height:84px; padding:8px; font-size:12px; }
+.day .num{ font-weight:700; color:#4b5563; }
+.badge{ display:inline-block; padding:4px 8px; border-radius:999px; font-size:12px; margin-right:6px; }
+.badge-close{ background: #fde68a; }
+.badge-tax{ background: #fecaca; }
+.badge-report{ background: #bfdbfe; }
+
+/* Reporting */
+.kpis{ display:grid; grid-template-columns: repeat(3, 1fr); gap:18px; margin-bottom:18px; }
+.kpi-card{ background:white; border-radius: var(--radius); padding:18px; box-shadow: var(--shadow); }
+.kpi-label{ color:var(--color-muted); font-weight:600; }
+.kpi-value{ font-size:28px; font-weight:800; color:var(--color-primary); }
+.kpi-trend{ font-size:12px; color:var(--color-muted); }
+
+.table-wrap{ overflow:auto; background:white; border-radius: var(--radius); box-shadow: var(--shadow); }
+.report-table{ width:100%; border-collapse: collapse; }
+.report-table th, .report-table td{ padding:10px 12px; border-bottom:1px solid #e5e7eb; }
+.report-table th{ text-align:left; background:#f8fafc; }
+
+/* Herramientas */
+.tools-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap:16px; }
+.tool{ background:white; border-radius: var(--radius); padding:16px; box-shadow: var(--shadow); display:flex; flex-direction:column; gap:6px; }
+.tool:hover{ transform: translateY(-2px); transition:.15s ease; }
+.tool-title{ font-weight:800; color:var(--color-primary); }
+.tool-desc{ color:var(--color-muted); }
+
+footer{ background:white; border-top:1px solid #e5e7eb; color:#4b5563; text-align:center; padding:22px 0; }
+
+@media (max-width: 900px){ .kpis{ grid-template-columns:1fr 1fr; } .tools-grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width: 600px){ .nav-links{ display:none; } .kpis, .tools-grid{ grid-template-columns:1fr; } }
