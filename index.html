@@ -33,24 +33,30 @@
     </div>
   </section>
 
-  <section id="calendario" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Calendario</h2>
-      <p class="muted">Fechas de cierre, impuestos y entregables.</p>
-      <div class="calendar">
-        <!-- Placeholder: puedes incrustar Google Calendar o Outlook aquí -->
-        <!-- Ejemplo: <iframe src='URL_DE_TU_CALENDARIO' style='border:0' width='100%' height='600' frameborder='0' scrolling='no'></iframe> -->
-        <div class="calendar-grid" id="calendar-grid">
-          <!-- Generado por JS como ejemplo del mes actual -->
-        </div>
-        <div class="legend">
-          <span class="badge badge-close">Cierre</span>
-          <span class="badge badge-tax">Impuestos</span>
-          <span class="badge badge-report">Reportes</span>
-        </div>
-      </div>
+  <div class="calendar">
+  <div class="cal-toolbar" aria-label="Controles de calendario">
+    <button id="cal-prev" class="btn btn-outline" type="button" title="Mes anterior">‹</button>
+
+    <div class="cal-center">
+      <select id="cal-month" aria-label="Seleccionar mes"></select>
+      <select id="cal-year" aria-label="Seleccionar año"></select>
     </div>
-  </section>
+
+    <div class="cal-right">
+      <strong id="cal-title"></strong>
+      <button id="cal-today" class="btn btn-primary" type="button">Hoy</button>
+      <button id="cal-next" class="btn btn-outline" type="button" title="Mes siguiente">›</button>
+    </div>
+  </div>
+
+  <div class="calendar-grid" id="calendar-grid"></div>
+
+  <div class="legend">
+    <span class="badge badge-close">Cierre</span>
+    <span class="badge badge-tax">Impuestos</span>
+    <span class="badge badge-report">Reportes</span>
+  </div>
+</div>
 
   <section id="reporting" class="section">
     <div class="container">

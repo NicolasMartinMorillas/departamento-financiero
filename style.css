@@ -78,3 +78,51 @@ footer{ background:white; border-top:1px solid #e5e7eb; color:#4b5563; text-alig
 
 @media (max-width: 900px){ .kpis{ grid-template-columns:1fr 1fr; } .tools-grid{ grid-template-columns:1fr 1fr; } }
 @media (max-width: 600px){ .nav-links{ display:none; } .kpis, .tools-grid{ grid-template-columns:1fr; } }
+.cal-toolbar{
+  display:flex; align-items:center; gap:10px; justify-content:space-between;
+  margin-bottom:12px;
+}
+.cal-center{ display:flex; gap:8px; align-items:center; }
+.cal-right{ display:flex; gap:8px; align-items:center; }
+.cal-toolbar select{
+  padding:8px 10px; border:1px solid #e5e7eb; border-radius:10px; background:#fff;
+}
+#cal-title{ color:var(--color-primary); }
+/* --- Calendario centrado y con ancho contenido --- */
+.calendar {
+  max-width: 1000px;      /* ajusta 900–1100px a tu gusto */
+  margin: 24px auto 56px; /* centra y deja aire arriba/abajo */
+  padding: 20px;          /* mantiene tu “card” respirando */
+  border-radius: 16px;    /* respeta tu estilo redondeado */
+}
+
+/* Si el título y subtítulo también se van muy anchos, centra su contenedor */
+.section-calendar, .calendar-section, .cal-wrapper {
+  width: min(1100px, 92vw);  /* usa el que tengas; no pasa nada si no existe */
+  margin: 0 auto;
+}
+
+/* Responsive: en pantallas pequeñas usa todo el ancho disponible */
+@media (max-width: 768px) {
+  .calendar { 
+    max-width: 100%;
+    margin: 16px auto 40px;
+    padding: 16px;
+  }
+}
+#cal-prev, #cal-next {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text, #111827); /* o ajusta a tu paleta */
+  width: 36px;
+  height: 36px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+#cal-prev:hover, #cal-next:hover {
+  background-color: var(--color-primary-light, #e5f2ff);
+}
